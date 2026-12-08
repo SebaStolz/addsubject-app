@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>AddSubject ist umgezogen</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #121212; color: #f2f2f2;
+      font-family: system-ui, sans-serif; font-size: 1.1rem; text-align: center; padding: 1rem; box-sizing: border-box; }
+    a { color: #ff8a1f; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <!-- Alte Adresse (sebastolz.github.io/addsubject-app) → neue Adresse; Bandcode, Projekt- und Pressemappen-Link
+       (alles in ?… und #…) werden mitgenommen. -->
+  <main>
+    <p>Die App AddSubject hat eine neue Adresse:</p>
+    <p><a id="neu" href="https://addsubject.github.io/">https://addsubject.github.io/</a></p>
+    <p>Du wirst gleich weitergeleitet. Installiert? Dann bitte die App neu von der neuen Adresse installieren.</p>
+  </main>
+  <script>
+    var ziel = 'https://addsubject.github.io/' + location.search + location.hash;
+    document.getElementById('neu').href = ziel;
+    location.replace(ziel);
+  </script>
+</body>
+</html>
